@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="TestCases.Login_Testcase">
+        <methods>
+          <include name="tearDown"/>
+          <include name="loginWithExcelData"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- TestCases.Login_Testcase -->
+      <class name="TestCases.Dashboard_TestCases">
+        <methods>
+          <include name="setUp"/>
+          <include name="loginAndVerifyDashboardFromExcel"/>
+        </methods>
+      </class> <!-- TestCases.Dashboard_TestCases -->
+      <class name="TestCases.Admin_Testcases">
+        <methods>
+          <include name="validateAdminModule"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestCases.Admin_Testcases -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
